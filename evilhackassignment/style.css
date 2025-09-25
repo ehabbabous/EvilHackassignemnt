@@ -1,0 +1,45 @@
+* {
+  margin: 5px;
+  padding: 5px;
+}
+
+#container {
+  background-color: silver;
+  width: 950px;
+}
+
+#header {
+  background-color: blue;
+  height: 150px;
+}
+
+#nav_bar {
+  background-color: red;
+  height: 290px;
+  width: 180px;
+  display: inline-block;
+}
+
+#main_content {
+  background-color: yellow;
+  height: 360px;
+  width: 725px;
+  display: inline-block;
+  vertical-align: top;
+}
+
+.subcontent {
+  background-color: blueviolet;
+  display: inline-block;
+  width: 200px;
+  height: 200px;
+  vertical-align: top;
+  margin: 10px;
+}
+
+#advertisements {
+  display: inline-block;
+  background-color: pink;
+  height: 90px;
+  width: 670px;
+}
